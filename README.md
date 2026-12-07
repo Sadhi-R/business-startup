@@ -1,6 +1,6 @@
 # Business Startup School
 
-The website for Business Startup School, the two-month entrepreneurial programme with Dr. Ram Prasad, Engineers Business Mentor.
+The website for Business Startup School, the two-month entrepreneurial programme with Dr.Ram Prasad, Engineers Business Mentor.
 
 The site is a small Node.js application with no npm dependencies. Node.js 20 or newer builds the pages and serves them, including the contact form.
 

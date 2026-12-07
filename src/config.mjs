@@ -5,14 +5,14 @@ export const site = {
   name: 'Business Startup School',
   tagline: 'Learn · Build · Create impact',
   description:
-    'A two-month entrepreneurial programme with Dr. Ram Prasad, Engineers Business Mentor. Idea, plan, growth, and connection for people ready to start.',
+    'A two-month entrepreneurial programme with Dr.Ram Prasad, Engineers Business Mentor. Idea, plan, growth, and connection for people ready to start.',
   phoneDisplay: '+91 88978 68747',
   phoneTel: '+918897868747',
   whatsappDisplay: '+91 80960 80360',
   whatsappUrl: 'https://wa.me/918096080360',
   whatsappGroupUrl,
   email: '10xwealthcreators@gmail.com',
-  mentor: 'Dr. Ram Prasad',
+  mentor: 'Dr.Ram Prasad',
   mentorRole: 'Engineers Business Mentor',
   themeColor: '#0E1C36',
   mailAccent: '#0E1C36',
@@ -54,5 +54,5 @@ export const site = {
   footerNote:
     'Entrepreneurial education. A registered organisation name, address, and tax details are not published on this site yet.',
   footerBlurb:
-    'A practical school for people who want to turn a business idea into a plan, with mentoring from Dr. Ram Prasad.',
+    'A practical school for people who want to turn a business idea into a plan, with mentoring from Dr.Ram Prasad.',
 };

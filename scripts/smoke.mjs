@@ -28,7 +28,7 @@ try {
     if (html.includes('ecs.sampathkumar@gmail.com') || html.includes('79810') || html.includes('Holistic Living')) {
       throw new Error(`${item} contains Holistic Living details`);
     }
-    if (item === '/' && !html.includes('Dr. Ram Prasad')) throw new Error('home is missing the mentor');
+    if (item === '/' && !html.includes('Dr.Ram Prasad')) throw new Error('home is missing the mentor');
     if (item === '/' && !html.includes('tel:+918897868747')) throw new Error('home is missing the school phone link');
     if ((item === '/' || item === '/contact') && !html.includes('https://chat.whatsapp.com/GpX6G27lg1v8E2c7vZFpEP')) {
       throw new Error(`${item} is missing the WhatsApp group link`);
