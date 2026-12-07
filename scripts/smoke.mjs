@@ -33,8 +33,8 @@ try {
     if ((item === '/' || item === '/contact') && !html.includes('https://chat.whatsapp.com/GpX6G27lg1v8E2c7vZFpEP')) {
       throw new Error(`${item} is missing the WhatsApp group link`);
     }
-    if ((item === '/' || item === '/contact') && !html.includes('/images/whatsapp-group-qr.png')) {
-      throw new Error(`${item} is missing the WhatsApp group QR`);
+    if (html.includes('/images/whatsapp-group-qr.png') || html.includes('/images/poster-pillars.jpg') || html.includes('/images/poster-day5.jpg')) {
+      throw new Error(`${item} still shows a removed poster or QR image`);
     }
   }
   const missing = await fetch(`http://127.0.0.1:${port}/no-such-page`);

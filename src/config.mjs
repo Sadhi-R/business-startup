@@ -11,7 +11,6 @@ export const site = {
   whatsappDisplay: '+91 80960 80360',
   whatsappUrl: 'https://wa.me/918096080360',
   whatsappGroupUrl,
-  whatsappGroupQr: '/images/whatsapp-group-qr.png',
   email: '10xwealthcreators@gmail.com',
   mentor: 'Dr. Ram Prasad',
   mentorRole: 'Engineers Business Mentor',
