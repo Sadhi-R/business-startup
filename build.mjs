@@ -76,10 +76,12 @@ function renderPage(page) {
   const canonical = `${siteUrl}${page.path === '/' ? '/' : page.path}`;
   const image = new URL(page.image, `${siteUrl}/`).href;
   const nav = site.nav
-    .map(
-      (item) =>
-        `<a href="${item.href}"${item.href === page.path ? ' aria-current="page"' : ''}>${escapeHtml(item.label)}</a>`,
-    )
+    .map((item) => {
+      if (item.href === '/contact') {
+        return `<a class="btn btn-solid" href="${item.href}"${item.href === page.path ? ' aria-current="page"' : ''}>${escapeHtml(item.label)}</a>`;
+      }
+      return `<a href="${item.href}"${item.href === page.path ? ' aria-current="page"' : ''}>${escapeHtml(item.label)}</a>`;
+    })
     .join('');
   const explore = site.explore.map((item) => `<li><a href="${item.href}">${escapeHtml(item.label)}</a></li>`).join('');
   const legal = site.legal.map((item) => `<li><a href="${item.href}">${escapeHtml(item.label)}</a></li>`).join('');
@@ -127,7 +129,7 @@ function renderPage(page) {
       </nav>
     </div>
   </header>
-  <main id="main">
+  <main id="main" class="page-enter">
     ${page.body}
   </main>
   <footer class="site-footer">
@@ -135,6 +137,7 @@ function renderPage(page) {
       <div>
         <a class="brand" href="/"${site.showWordmark === false ? ` aria-label="${escapeHtml(site.name)} home"` : ''}>${site.logoHtml}${site.showWordmark === false ? '' : `<span><strong>${escapeHtml(site.name)}</strong><small>${escapeHtml(site.tagline)}</small></span>`}</a>
         <p>${escapeHtml(site.footerBlurb)}</p>
+        <p class="help" style="margin-top:0.85rem;color:rgba(231,237,247,.7)">${escapeHtml(site.tagline)}</p>
       </div>
       <div><h2>Explore</h2><ul>${explore}</ul></div>
       <div><h2>Policies</h2><ul>${legal}</ul></div>
@@ -169,6 +172,9 @@ function whatsappGroup() {
     <p>Open the group on this phone or computer. Joining the group is a conversation, not a confirmed seat.</p>
     <a class="btn btn-solid" href="${href}" target="_blank" rel="noopener noreferrer">Join the WhatsApp group</a>
   </div>
+  <figure class="wa-visual">
+    <img src="/images/feature-connect.jpg" width="1152" height="864" alt="Entrepreneurs gathering in a refined evening lounge" loading="lazy" />
+  </figure>
 </div>`;
 }
 
