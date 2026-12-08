@@ -420,7 +420,7 @@ a {
   height: auto;
   max-height: 31rem;
   object-fit: cover;
-  object-position: center 12%;
+  object-position: center 18%;
   border-radius: calc(var(--radius-lg) - 0.35rem);
   transition: transform 0.7s var(--ease);
 }
@@ -1465,6 +1465,11 @@ textarea {
   border-radius: var(--radius-lg);
   padding: 1.4rem;
   box-shadow: var(--shadow-sm);
+}
+
+.mentor-spotlight--text {
+  grid-template-columns: 1fr;
+  max-width: 42rem;
 }
 
 .mentor-spotlight img {
